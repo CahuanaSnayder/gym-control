@@ -1,0 +1,21 @@
+# Token personal de la API de DNI (nunca se sube)
+token_dni.txt
+
+# Base de datos local (se crea sola al iniciar; puede tener datos personales)
+*.db
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Configuración local del editor
+.vscode/
+
+# Documentos e imágenes de la entrega
+*.docx
+*.pptx
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.zip
